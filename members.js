@@ -16,3 +16,16 @@ let std3 = new Student("phillips",22);
 std1.display();
 std2.display();
 std3.display();
+
+
+class BankAccount {
+    #balance = 1000;
+
+    getBalance() {
+        return this.#balance;
+    }
+}
+
+let account = new BankAccount();
+
+console.log(account.getBalance());
